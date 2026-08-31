@@ -1,7 +1,7 @@
 import socket
 
-HOST = '172.168.1.1'
-PORT = 80
+HOST = 'www.gnu.org' # local || LAN
+PORT = 80 # private.ports -- 94, 9400, 10940, 9494
 
 
 client_socket = socket.socket(socket.AF_INET, socket.SOCK_STREAM)
@@ -14,8 +14,8 @@ try:
 	http_request = (
 		"GET / HTTP/1.1\r\n"
 		f"HOST: {HOST}:{PORT}\r\n"
-		"User-Agent: Hamdan/1.0\r\n"
-		"Accept: text/html\r\n"
+		"User-Agent: JustSend/1.0\r\n"
+		"Accept: */*\r\n"
 		"Connection: close\r\n"
 		"\r\n"
 	)
